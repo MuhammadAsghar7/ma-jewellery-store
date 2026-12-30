@@ -266,7 +266,7 @@ function initializeOrderForm() {
       `Phone: ${customer.get("phone")}`,
       `Delivery address: ${customer.get("address")}`
     ].join("\n");
-    const whatsappUrl = `https://wa.me/923001234567?text=${encodeURIComponent(message)}`;
+    const whatsappUrl = `https://wa.me/923436072011?text=${encodeURIComponent(message)}`;
     window.open(whatsappUrl, "_blank", "noopener,noreferrer");
   });
 }

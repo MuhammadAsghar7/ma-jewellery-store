@@ -1,6 +1,6 @@
 # M.A. Jewellery
 
-A responsive multi-page necklace storefront made with HTML, CSS and vanilla JavaScript. Product and cart data stay in the browser; submitting the order form opens WhatsApp with the full order details prefilled for **923001234567**.
+A responsive multi-page necklace storefront made with HTML, CSS and vanilla JavaScript. Product and cart data stay in the browser; submitting the order form opens WhatsApp with the full order details prefilled for **923436072011**.
 
 ## Test locally
 
